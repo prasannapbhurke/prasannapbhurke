@@ -1,17 +1,15 @@
 %-------------------------------------------------------------------------------
-% Prasanna Pradeep Bhurke - Two-Column Engineering Resume (Guaranteed 1-Page Fit)
-% Format: pdflatex / Overleaf Compatible (0 Errors, 0 Blank Pages)
+% Prasanna Pradeep Bhurke - Single-Column ATS-Safe Engineering Resume (1-Page)
+% Format: pdflatex / Overleaf Compatible
 %-------------------------------------------------------------------------------
 
 \documentclass[letterpaper,10pt]{article}
 \usepackage[utf8]{inputenc}
-\usepackage[margin=0.35in]{geometry}
+\usepackage[margin=0.4in]{geometry}
 \usepackage{titlesec}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
 \usepackage{xcolor}
-\usepackage{tabularx}
-\usepackage{paracol}
 
 % Accent Color
 \definecolor{primary}{RGB}{70, 130, 180}
@@ -20,10 +18,10 @@
 \titleformat{\section}
   {\color{primary}\large\bfseries}
   {}{0em}{}
-  [\color{primary}\hrule height 0.6pt \vspace{-3pt}]
+  [\color{primary}\hrule height 0.6pt \vspace{-2pt}]
 
-% Itemize list formatting - tight spacing to guarantee 1-page fit
-\setlist[itemize]{leftmargin=*,noitemsep,topsep=1pt,parsep=0pt,partopsep=0pt}
+% Tight list spacing for 1-page fit
+\setlist[itemize]{leftmargin=1.2em,noitemsep,topsep=1pt,parsep=0pt,partopsep=0pt}
 \pagestyle{empty}
 
 \begin{document}
@@ -41,110 +39,81 @@
 \vspace{-6pt}
 
 %-------------------------------------------------------------------------------
-% TWO-COLUMN LAYOUT
+% EDUCATION
 %-------------------------------------------------------------------------------
-\columnratio{0.44}
-\begin{paracol}{2}
-
-%=========================================
-% LEFT COLUMN
-%=========================================
 \section*{Education}
+\textbf{B.Tech in Computer Science \& Engineering} — DYPCET, Kolhapur (3rd Year / Sem 5) \hfill 2025 -- 2028 $|$ \textbf{CGPA: 8.0} \\
+\textbf{Diploma in Electronics \& Computer Engineering} — New Institute of Technology \hfill 2023 -- 2025 $|$ \textbf{91.00\%}
 
-\textbf{B.Tech in Computer Science \& Engineering} \\
-DYPCET, Kolhapur (3rd Year / Sem 5) \\
-2025 -- 2028 \quad $|$ \quad \textbf{CGPA: 8.0} \\[4pt]
-
-\textbf{Diploma in Electronics \& Computer Eng.} \\
-New Institute of Technology \\
-2023 -- 2025 \quad $|$ \quad \textbf{Percentage: 91.00\%}
-
+%-------------------------------------------------------------------------------
+% TECHNICAL SKILLS
+%-------------------------------------------------------------------------------
 \section*{Technical Skills}
-
 \textbf{Languages:} Python, C++, Java, JavaScript, TypeScript, SQL \\
-\textbf{AI/ML \& RAG:} Agentic AI, Hybrid RAG (ChromaDB, BM25, RRF), RapidOCR, Scikit-Learn, NLTK \\
-\textbf{Web \& Mobile:} React, FastAPI, Node.js, Express, Tailwind CSS, Android Studio (Java/Kotlin) \\
-\textbf{Cloud \& DevOps:} Docker, Kubernetes, Terraform, GitHub Actions, AWS, Linux, Git
+\textbf{AI/ML \& RAG:} Agentic AI, Hybrid RAG (FAISS, ChromaDB, BM25, RRF), RapidOCR, Scikit-Learn (IsolationForest), NLTK \\
+\textbf{Web \& Mobile:} React, Vite, FastAPI, Node.js, Express, Streamlit, Tailwind CSS, Android Studio (Java/Kotlin) \\
+\textbf{Cloud \& DevOps:} Docker, Kubernetes, Terraform, GitHub Actions, AWS, Pyodide WebAssembly, Linux, Git
 
-\section*{Certifications \& Internships}
+%-------------------------------------------------------------------------------
+% VIRTUAL INTERNSHIPS & CERTIFICATIONS
+%-------------------------------------------------------------------------------
+\section*{Virtual Internships \& Certifications}
 \begin{itemize}
-    \item \textbf{Oracle} Agentic AI Certified Foundations Associate (2026)
-    \item \textbf{AICTE--EduSkills} DevOps \& Cloud Automation Virtual Intern (Grade O, 2026)
-    \item \textbf{AICTE--EduSkills} GenAI, Deep Learning \& LLMs Virtual Intern (Grade O, 2026)
-    \item \textbf{AICTE--EduSkills \& HPE Juniper} Networking Cloud Virtual Intern (Grade O, 2026)
-    \item \textbf{Juniper} JNCIA-Cloud Associate \& \textbf{Cisco} Python Essentials 2 (2026)
-    \item \textbf{AWS} Cloud Credential \& \textbf{Android} Developer Virtual Intern
+    \item \textbf{DevOps \& Cloud Automation Virtual Intern} — AICTE / EduSkills Academy (\textbf{Grade O — 100\%}) \hfill Oct -- Dec 2026
+    \item \textbf{Networking Cloud Virtual Intern} — AICTE / EduSkills \& HPE Juniper (\textbf{Grade O}) \hfill Aug -- Oct 2026
+    \item \textbf{Generative AI, Deep Learning \& LLMs Virtual Intern} — AICTE / EduSkills (\textbf{Grade O}) \hfill Jun -- Aug 2026
+    \item \textbf{Certifications:} Oracle Agentic AI Foundations Associate (2026) $|$ Juniper JNCIA-Cloud Associate (2026) $|$ Cisco Python Essentials 2 (2026) $|$ Cursa Cloud Computing 51h (2026) $|$ AWS Cloud Credential $|$ Android Developer Virtual Intern
 \end{itemize}
 
-\section*{Achievements}
-\begin{itemize}
-    \item Scored \textbf{91.00\%} in Diploma (Top academic performance)
-    \item Achieved \textbf{Grade O (Outstanding)} in 3 AICTE--EduSkills Virtual Internships
-    \item Organized and led multiple technical and institutional events
-\end{itemize}
-
-%=========================================
-% RIGHT COLUMN
-%=========================================
-\switchcolumn
-
+%-------------------------------------------------------------------------------
+% PROJECTS
+%-------------------------------------------------------------------------------
 \section*{Projects}
 
-\textbf{ResearchPilot (AI Research \& Hybrid RAG)}
+\textbf{ResearchPilot} — \textit{Python, FastAPI, Streamlit, FAISS, Docker} \hfill \href{https://github.com/prasannapbhurke/researchpilot}{[GitHub]}
 \begin{itemize}
-    \item Built AI-powered paper discovery, hybrid RAG, integrity audit, and knowledge graph platform
-    \item Packaged modular Python retrieval and synthesis pipeline with Docker
+    \item Engineered an AI research discovery, hybrid RAG, literature synthesis, integrity audit, and knowledge graph platform.
+    \item Packaged FastAPI + Streamlit + FAISS retrieval services into a containerized Docker workflow.
 \end{itemize}
-\vspace{3pt}
+\vspace{2pt}
 
-\textbf{AetherCode Cloud Sandbox (Web IDE)}
+\textbf{AetherCode Cloud Sandbox} — \textit{React 19, Vite, Monaco Editor, Node.js/Express, Pyodide WASM, Docker} \hfill \href{https://github.com/prasannapbhurke/aethercode-cloud-sandbox}{[GitHub]}
 \begin{itemize}
-    \item Engineered sandboxed Python code execution platform and web IDE using Pyodide WebAssembly
-    \item Added Docker container isolation for safe, repeatable execution
+    \item Built an isolated online Python execution engine and web IDE with Monaco Editor, browser-side Pyodide WebAssembly, and Docker sandboxing.
 \end{itemize}
-\vspace{3pt}
+\vspace{2pt}
 
-\textbf{Cybersecurity RAG Assistant}
+\textbf{Cybersecurity RAG Assistant} — \textit{Python, FastAPI, React, Hybrid Vector/BM25, Docker, Kubernetes} \hfill \href{https://github.com/prasannapbhurke/Cybersecurity_RAG_Assistant}{[GitHub]}
 \begin{itemize}
-    \item Developed FastAPI + React assistant with Hybrid Vector/BM25 retrieval
-    \item Configured Docker and Kubernetes deployment manifests for scalable serving
+    \item Developed an evidence-grounded SOC incident investigation assistant combining Hybrid Vector/BM25 RAG, rule-based log correlation, and PII redaction.
+    \item Configured Docker Compose and Kubernetes manifests for cloud-native FastAPI + React deployment.
 \end{itemize}
-\vspace{3pt}
+\vspace{2pt}
 
-\textbf{AegisCloud SOC (SIEM + SOAR)}
+\textbf{AegisCloud SOC (SIEM + SOAR)} — \textit{Python, Streamlit, SQLAlchemy, Scikit-Learn, MITRE ATT\&CK} \hfill \href{https://github.com/prasannapbhurke/aegiscloud-soc}{[GitHub]}
 \begin{itemize}
-    \item Implemented cloud-based cybersecurity log monitoring and threat detection system
-    \item Built automated SOAR response playbooks for anomalous activity triage
+    \item Implemented cloud cybersecurity log monitoring and threat detection using IsolationForest anomaly scoring and MITRE ATT\&CK-aligned SOAR playbooks.
 \end{itemize}
-\vspace{3pt}
+\vspace{2pt}
 
-\textbf{SmartRAG (Offline Multimodal Q\&A)}
+\textbf{SmartRAG (Offline Multimodal Q\&A)} — \textit{Python, Streamlit, ChromaDB, PyMuPDF, RapidOCR ONNX} \hfill \href{https://github.com/prasannapbhurke/SmartRAG}{[GitHub]}
 \begin{itemize}
-    \item Built 100\% offline-first document Q\&A with ChromaDB + BM25 + RRF hybrid search
-    \item Integrated RapidOCR for diagram and embedded image text parsing
+    \item Built a 100\% offline-first multimodal document Q\&A engine fusing ChromaDB + BM25 via Reciprocal Rank Fusion (RRF) with RapidOCR diagram parsing.
 \end{itemize}
-\vspace{3pt}
+\vspace{2pt}
 
-\textbf{DSA Visualizer Pro}
+\textbf{DSA Visualizer Pro} — \textit{Java (Android), React, Node.js/Express, PostgreSQL} \hfill \href{https://github.com/prasannapbhurke/DSA-Visualizer-Pro}{[GitHub]}
 \begin{itemize}
-    \item Developed 30+ interactive algorithm visualizers with real-time Big-O complexity analysis
-    \item Engineered Android APK and desktop Java control center
+    \item Built a full-stack DSA learning suite with Android Canvas visualizers, React web client, Google OAuth, role-based classrooms, and OpenAPI-documented Express API.
 \end{itemize}
 
-\section*{Leadership \& Activities}
-
-\textbf{Event Coordinator} (2023--2025)
+%-------------------------------------------------------------------------------
+% ACHIEVEMENTS & LEADERSHIP
+%-------------------------------------------------------------------------------
+\section*{Achievements \& Leadership}
 \begin{itemize}
-    \item Led planning and execution of technical and sports events
-    \item Managed teams and coordinated logistics
+    \item Achieved \textbf{91.00\%} in Diploma Engineering and earned \textbf{Grade O (Outstanding)} across 3 AICTE--EduSkills virtual internships.
+    \item \textbf{Event Coordinator (2023--2025) \& Core Team Member, NIT Kolhapur:} Led planning, team coordination, and logistics for institutional technical and sports events.
 \end{itemize}
-\vspace{3pt}
-
-\textbf{Core Team Member, NIT Kolhapur}
-\begin{itemize}
-    \item Organized large-scale institutional events and coordinated team operations
-\end{itemize}
-
-\end{paracol}
 
 \end{document}
