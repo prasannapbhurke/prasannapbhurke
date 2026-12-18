@@ -308,40 +308,6 @@ class SentinelAgent:
       }
     },
     {
-      id: 'beatmatch-reel',
-      title: 'BeatMatch-Reel',
-      category: 'AI Audio & Video Processing',
-      description: 'Automated AI audio-video synchronization tool that aligns music beats with video cutpoints for seamless social media reel generation.',
-      image: 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80',
-      tags: ['Python', 'Audio Processing', 'Beat Detection', 'Video Sync', 'FFmpeg'],
-      metrics: {
-        tempo: 'Real-time BPM Tracking',
-        sync: 'Sub-frame Precision',
-        export: 'Automated MP4 Reel'
-      },
-      githubUrl: 'https://github.com/prasannapbhurke/BeatMatch-Reel',
-      sampleCode: `import librosa
-
-def extract_beats(audio_path):
-    y, sr = librosa.load(audio_path)
-    tempo, beat_frames = librosa.beat.beat_track(y=y, sr=sr)
-    beat_times = librosa.frames_to_time(beat_frames, sr=sr)
-    return tempo, beat_times`,
-      expectedOutput: `[AUDIO ENGINE] Analyzing track tempo...
-[BPM DETECTED] 128.0 BPM (Transients identified: 42 beat markers)
-[VIDEO SYNC] Aligning 6 clip transitions to peak beat frames
-[RENDER] Successfully exported BeatMatched Reel (reel_output.mp4)`,
-      details: {
-        architecture: 'Uses Librosa spectral audio processing in Python to detect audio onset transients and BPM tempo, pairing peak beat timestamps with FFmpeg video editing cuts.',
-        features: [
-          'Librosa audio spectral analysis & transient peak detection',
-          'Automated frame-accurate video cut alignment to music beats',
-          'FFmpeg video rendering pipeline for high-quality MP4 output',
-          'Configurable BPM thresholds and transition effects'
-        ]
-      }
-    },
-    {
       id: 'logiclens',
       title: 'LogicLens',
       category: 'Desktop App & Programming Logic',

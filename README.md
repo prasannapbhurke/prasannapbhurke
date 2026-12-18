@@ -379,21 +379,6 @@ Interactive Data Structures & Algorithms Control Center and Android application 
 <br/>
 
 <details>
-<summary><b>03. BeatMatch-Reel (AI Audio & Video Beat Sync Engine)</b></summary>
-
-<br/>
-
-Automated AI audio-video synchronization tool that aligns music beats with video cutpoints for seamless social media reel generation.
-
-| Stack | Scale | Performance | Security | Impact | Repository |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| Python, Audio Processing, Beat Detection, Video Sync, FFmpeg | Real-time BPM Tracking | Sub-frame Beat Precision | Local File Processing | Automated Reel Production | [View Codebase](https://github.com/prasannapbhurke/BeatMatch-Reel) |
-
-</details>
-
-<br/>
-
-<details>
 <summary><b>04. LogicLens (Desktop Programming Logic Visualizer)</b></summary>
 
 <br/>

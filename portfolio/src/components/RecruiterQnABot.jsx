@@ -126,7 +126,7 @@ const agentLoop = new AgenticAIWorkflow({
       };
     } else if (q.includes('project') || q.includes('sentinel') || q.includes('threat') || q.includes('dsa') || q.includes('logiclens')) {
       return {
-        text: `Prasanna's key engineered projects include:\n• **Sentinel-AI-X**: Autonomous AI threat intelligence agent delivering sub-30ms vulnerability payload detection.\n• **DSA Visualizer Pro**: Interactive algorithm execution tracing engine & native Android APK (Java).\n• **LogicLens**: Cross-platform Electron desktop visualizer for memory stack frames and AST transitions.\n• **BeatMatch-Reel**: AI audio-video synchronization tool.`,
+        text: `Prasanna's key engineered projects include:\n• **ResearchPilot**: AI-powered research paper discovery, hybrid RAG, integrity audit, and knowledge graph platform.\n• **AetherCode Cloud Sandbox**: Sandboxed Python web IDE with Pyodide WebAssembly & Docker isolation.\n• **Cybersecurity RAG Assistant**: FastAPI + React hybrid Vector/BM25 RAG with Docker & Kubernetes.\n• **DSA Visualizer Pro**: Interactive algorithm execution tracing engine & native Android APK (Java).`,
         snippet: `// Sentinel-AI-X Sub-30ms Payload Inspection Engine
 async function inspectPayload(payload) {
   const threatScore = await zeroTrustModel.evaluate(payload);
