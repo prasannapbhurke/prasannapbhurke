@@ -56,7 +56,7 @@ export default function Experience() {
   const experiences = isBatman 
     ? [
         {
-          title: '🦇 Senior Software Engineer & Batcave AI Architect',
+          title: '🦇 Batcave AI & Full-Stack Builder',
           company: 'Wayne Enterprises Open-Source R&D Node',
           period: '2023 – Present',
           description: 'Architecting machine learning threat classification pipelines, browser extensions, and Batcave mainframe infrastructure.',
@@ -82,6 +82,31 @@ export default function Experience() {
         }
       ]
     : [
+        {
+          title: 'DevOps & Cloud Automation Virtual Intern',
+          company: 'AICTE / EduSkills Academy',
+          period: 'Oct 2026 – Dec 2026',
+          periodDetail: '8-Week Virtual Internship Credential',
+          description: 'Completed hands-on DevOps & Cloud Automation training covering containerization, CI/CD pipelines, Infrastructure as Code, and Kubernetes.',
+          highlights: [
+            'Worked with Docker, Docker Compose, GitHub Actions CI/CD, Terraform IaC, and Ansible',
+            'Explored Kubernetes orchestration (Ingress, Helm, Kustomize) and SRE observability patterns',
+            'Built a scalable microservice capstone integrating CI/CD and Infrastructure as Code'
+          ],
+          skills: ['Docker', 'Kubernetes', 'Terraform', 'GitHub Actions', 'Linux', 'CI/CD']
+        },
+        {
+          title: 'Generative AI, Deep Learning & LLMs Virtual Intern',
+          company: 'AICTE / EduSkills Virtual Internship',
+          period: 'Jun 2026 – Aug 2026',
+          periodDetail: 'Grade: O (Outstanding)',
+          description: 'Completed an 8-week virtual internship in Generative AI, deep learning architectures, and large language model workflows.',
+          highlights: [
+            'Applied hybrid RAG (ChromaDB + BM25 + RRF), OCR parsing, and agentic workflows in Sem 5 projects',
+            'Built ResearchPilot, SmartRAG, and Cybersecurity RAG Assistant with grounded retrieval'
+          ],
+          skills: ['Generative AI', 'Deep Learning', 'LLMs', 'RAG', 'Python']
+        },
         {
           title: 'AI / ML & Web Engineering Projects',
           company: 'Open Source & Independent Engineering',

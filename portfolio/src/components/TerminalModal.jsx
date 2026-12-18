@@ -161,7 +161,7 @@ export default function TerminalModal({ isOpen, onClose }) {
         newHistory.push({
           type: 'output',
           text: `PRASANNA BHURKE
-Senior Software Engineer & AI/ML Specialist
+3rd Year CSE Student | AI/ML & Full-Stack Developer
 Location: India | Remote
 Specialization: NLP Classification, Browser Extensions, Full Stack Backends
 Precision: 98.2% Spam Detection Benchmark`

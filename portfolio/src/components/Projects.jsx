@@ -20,18 +20,29 @@ export default function Projects() {
     repos: 18,
     stars: 32,
     followers: 16,
+    forks: 12,
     loaded: false
   });
 
   useEffect(() => {
-    fetch('https://api.github.com/users/prasannapbhurke')
-      .then((res) => res.json())
-      .then((data) => {
-        if (data.public_repos !== undefined) {
+    Promise.all([
+      fetch('https://api.github.com/users/prasannapbhurke').then((r) => r.json()),
+      fetch('https://api.github.com/users/prasannapbhurke/repos?per_page=100').then((r) => r.json())
+    ])
+      .then(([user, repos]) => {
+        if (user && user.public_repos !== undefined) {
+          const totalStars = Array.isArray(repos)
+            ? repos.reduce((acc, repo) => acc + (repo.stargazers_count || 0), 0)
+            : 32;
+          const totalForks = Array.isArray(repos)
+            ? repos.reduce((acc, repo) => acc + (repo.forks_count || 0), 0)
+            : 12;
+
           setGithubStats({
-            repos: data.public_repos,
-            stars: 32,
-            followers: data.followers || 16,
+            repos: user.public_repos,
+            stars: totalStars,
+            followers: user.followers || 16,
+            forks: totalForks,
             loaded: true
           });
         }
@@ -48,6 +59,182 @@ export default function Projects() {
   }, []);
 
   const projects = [
+    {
+      id: 'researchpilot',
+      title: 'ResearchPilot',
+      category: 'AI & Agentic RAG',
+      description: 'AI-powered research paper discovery, hybrid RAG, literature synthesis, integrity audit, and knowledge graph platform.',
+      image: 'https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80',
+      tags: ['Python', 'Hybrid RAG', 'Knowledge Graph', 'Docker', 'LLM Agents'],
+      metrics: {
+        retrieval: 'Hybrid Semantic + Lexical',
+        audit: 'Integrity & Citation Audit',
+        deployment: 'Docker Containerized'
+      },
+      githubUrl: 'https://github.com/prasannapbhurke/researchpilot',
+      sampleCode: `class ResearchPilotPipeline:
+    def synthesize(self, query, papers):
+        # Hybrid retrieval + knowledge graph synthesis
+        ranked = self.hybrid_search(query, papers)
+        return self.generate_synthesis(ranked)`,
+      expectedOutput: `[RESEARCHPILOT] Querying paper index...
+[HYBRID RAG] Fused dense + lexical candidates
+[KNOWLEDGE GRAPH] Extracted 14 concept links & citations`,
+      details: {
+        architecture: 'Modular Python platform combining academic paper discovery, hybrid RAG retrieval, integrity auditing, and knowledge graph construction.',
+        features: [
+          'Hybrid retrieval for research paper discovery and synthesis',
+          'Citation & integrity audit pipeline',
+          'Knowledge graph generation across literature',
+          'Dockerized backend for reproducible deployment'
+        ]
+      }
+    },
+    {
+      id: 'aethercode-cloud-sandbox',
+      title: 'AetherCode Cloud Sandbox',
+      category: 'Cloud & Web IDE',
+      description: 'Cloud-based sandboxed Python code execution platform & web IDE with Pyodide WebAssembly and Docker isolation.',
+      image: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80',
+      tags: ['JavaScript', 'Pyodide', 'WebAssembly', 'Docker', 'Web IDE'],
+      metrics: {
+        runtime: 'Pyodide WASM + Docker',
+        isolation: 'Sandboxed Execution',
+        interface: 'Browser Web IDE'
+      },
+      githubUrl: 'https://github.com/prasannapbhurke/aethercode-cloud-sandbox',
+      sampleCode: `async function runInSandbox(pythonCode) {
+  const pyodide = await loadPyodide();
+  return await pyodide.runPythonAsync(pythonCode);
+}`,
+      expectedOutput: `[AETHERCODE] Pyodide WebAssembly runtime ready
+[SANDBOX] Executing user script in isolated environment...
+[OUTPUT] Execution completed safely (0 errors)`,
+      details: {
+        architecture: 'Dual-mode sandboxed Python execution web IDE leveraging Pyodide WebAssembly in-browser and Docker container isolation.',
+        features: [
+          'In-browser Python execution via Pyodide WebAssembly',
+          'Docker container isolation for untrusted code runs',
+          'Interactive web IDE with instant stdout/stderr streaming'
+        ]
+      }
+    },
+    {
+      id: 'aegiscloud-soc',
+      title: 'AegisCloud SOC',
+      category: 'AI Security & Threat Intelligence',
+      description: 'Cloud-Based Cybersecurity Log Monitoring & Threat Detection System (SIEM + SOAR).',
+      image: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80',
+      tags: ['Python', 'SIEM', 'SOAR', 'Cybersecurity', 'Log Analytics'],
+      metrics: {
+        mode: 'SIEM + SOAR',
+        detection: 'Real-Time Log Monitoring',
+        response: 'Automated Playbooks'
+      },
+      githubUrl: 'https://github.com/prasannapbhurke/aegiscloud-soc',
+      sampleCode: `def evaluate_log_event(event):
+    if event.get("failed_logins", 0) > 5:
+        return {"alert": "BRUTE_FORCE", "soar_action": "ISOLATE_IP"}
+    return {"alert": "NORMAL"}`,
+      expectedOutput: `[AEGISCLOUD SOC] Ingesting telemetry stream...
+[SIEM] Detected anomalous auth burst from 192.168.1.44
+[SOAR] Triggered automated containment playbook`,
+      details: {
+        architecture: 'Python-based SIEM and SOAR security operations platform for log ingestion, anomaly detection, and automated incident response.',
+        features: [
+          'Centralized cloud log monitoring and correlation',
+          'Automated threat detection rules',
+          'SOAR playbook triggers for rapid incident triage'
+        ]
+      }
+    },
+    {
+      id: 'cybersecurity-rag-assistant',
+      title: 'Cybersecurity RAG Assistant',
+      category: 'AI & Agentic RAG',
+      description: 'Cloud-Based Cybersecurity RAG Assistant with FastAPI, React, Hybrid Vector/BM25 Retrieval, Docker, and Kubernetes.',
+      image: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80',
+      tags: ['Python', 'FastAPI', 'React', 'Docker', 'Kubernetes', 'Hybrid RAG'],
+      metrics: {
+        retrieval: 'Hybrid Vector + BM25',
+        infra: 'Docker & Kubernetes',
+        stack: 'FastAPI + React'
+      },
+      githubUrl: 'https://github.com/prasannapbhurke/Cybersecurity_RAG_Assistant',
+      sampleCode: `@app.post("/api/query")
+async def query_security_kb(prompt: str):
+    docs = hybrid_retriever.search(prompt, top_k=5)
+    return {"answer": llm.generate(prompt, docs), "sources": len(docs)}`,
+      expectedOutput: `[FASTAPI] Querying Hybrid Vector + BM25 index...
+[RETRIEVAL] Top-5 CVE & OWASP passages fused
+[RESPONSE] Grounded mitigation steps returned in 42ms`,
+      details: {
+        architecture: 'Full-stack FastAPI + React security assistant combining dense vector search with BM25 lexical matching, packaged for Docker and Kubernetes.',
+        features: [
+          'Hybrid Vector + BM25 retrieval for cybersecurity knowledge bases',
+          'FastAPI REST backend with React frontend',
+          'Docker and Kubernetes deployment manifests'
+        ]
+      }
+    },
+    {
+      id: 'smartrag',
+      title: 'SmartRAG',
+      category: 'AI & Agentic RAG',
+      description: '100% offline-first multimodal Document Q&A system with hybrid search (ChromaDB + BM25 + RRF) and RapidOCR diagram parsing.',
+      image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80',
+      tags: ['Python', 'ChromaDB', 'BM25', 'RRF', 'RapidOCR'],
+      metrics: {
+        privacy: '100% Offline-First',
+        fusion: 'ChromaDB + BM25 + RRF',
+        ocr: 'RapidOCR Diagram Parsing'
+      },
+      githubUrl: 'https://github.com/prasannapbhurke/SmartRAG',
+      sampleCode: `def rrf_fuse(vector_hits, bm25_hits, k=60):
+    scores = {}
+    for rank, doc in enumerate(vector_hits):
+        scores[doc] = scores.get(doc, 0) + 1 / (k + rank + 1)
+    return sorted(scores.items(), key=lambda x: x[1], reverse=True)`,
+      expectedOutput: `[SMARTRAG] Loaded local ChromaDB + BM25 index (offline)
+[RAPIDOCR] Extracted text from 3 embedded diagrams
+[RRF] Ranked top context chunks for local Q&A`,
+      details: {
+        architecture: 'Privacy-preserving offline multimodal RAG engine using ChromaDB, BM25, Reciprocal Rank Fusion (RRF), and RapidOCR for diagram text extraction.',
+        features: [
+          '100% offline-first execution with zero external data leakage',
+          'Hybrid ChromaDB + BM25 search with Reciprocal Rank Fusion',
+          'RapidOCR parsing for diagrams and embedded images'
+        ]
+      }
+    },
+    {
+      id: 'clouddedup',
+      title: 'CloudDedup',
+      category: 'Cloud & Web IDE',
+      description: 'Cloud File Deduplication and Storage Optimizer for detecting duplicate file groups and reclaiming storage space.',
+      image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80',
+      tags: ['Python', 'JavaScript', 'Storage Optimization', 'Deduplication'],
+      metrics: {
+        engine: 'Hash-Based Deduplication',
+        ui: 'Web Dashboard',
+        goal: 'Storage Optimization'
+      },
+      githubUrl: 'https://github.com/prasannapbhurke/CloudDedup',
+      sampleCode: `import hashlib
+def file_digest(chunk):
+    return hashlib.sha256(chunk).hexdigest()`,
+      expectedOutput: `[CLOUDDEDUP] Scanning 1,240 cloud objects...
+[HASH] Identified 184 duplicate file groups
+[SAVINGS] Reclaimed 38.4% storage footprint`,
+      details: {
+        architecture: 'Python + JavaScript web platform for content-hash deduplication, duplicate group inspection, and storage analytics.',
+        features: [
+          'Content-hash duplicate detection across file groups',
+          'Interactive web dashboard for storage savings analytics',
+          'Automated cleanup recommendations'
+        ]
+      }
+    },
     {
       id: 'sentinel-ai-x',
       title: 'Sentinel-AI-X',
@@ -624,7 +811,7 @@ public class AuditLogger {
           </div>
 
           {/* GitHub Live Stats Badge */}
-          <div className={`p-4 rounded-2xl border backdrop-blur-md flex items-center gap-6 ${
+          <div className={`p-4 rounded-2xl border backdrop-blur-md flex flex-wrap items-center gap-6 ${
             isBatman
               ? 'bg-[#0a0d16]/80 border-yellow-500/30 text-yellow-300'
               : 'bg-[#0f1019]/80 border-purple-500/30 text-purple-300'
@@ -636,10 +823,15 @@ public class AuditLogger {
                 <span className="text-lg font-bold font-mono text-white">{githubStats.repos} Repositories</span>
               </div>
             </div>
-            <div className="h-8 w-[1px] bg-slate-800" />
+            <div className="h-8 w-[1px] bg-slate-800 hidden sm:block" />
             <div>
               <span className="text-xs font-mono block opacity-80">Total Stars</span>
               <span className="text-lg font-bold font-mono text-amber-400">★ {githubStats.stars}</span>
+            </div>
+            <div className="h-8 w-[1px] bg-slate-800 hidden sm:block" />
+            <div>
+              <span className="text-xs font-mono block opacity-80">Forks & Community</span>
+              <span className="text-lg font-bold font-mono text-emerald-400">🍴 {githubStats.forks} | 👥 {githubStats.followers}</span>
             </div>
           </div>
         </div>
@@ -851,6 +1043,33 @@ public class AuditLogger {
                     <p className="text-slate-300 text-sm leading-relaxed">
                       {selectedProject.details.architecture}
                     </p>
+                  </div>
+
+                  {/* System Flow & Microservice Topology Diagram */}
+                  <div className="p-4 rounded-xl bg-slate-950/90 border border-slate-800 space-y-3 font-mono text-xs">
+                    <div className="flex items-center justify-between text-[11px] pb-2 border-b border-slate-800">
+                      <span className={`font-bold flex items-center gap-1.5 ${isBatman ? 'text-yellow-300' : 'text-purple-300'}`}>
+                        <Layers size={14} /> LIVE ARCHITECTURE FLOWCHART
+                      </span>
+                      <span className="text-emerald-400 text-[10px] font-bold">Zero-Trust Pipeline</span>
+                    </div>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center text-[11px] pt-1">
+                      <div className="p-3 rounded-lg bg-slate-900 border border-slate-800 text-slate-200 space-y-1">
+                        <span className="text-purple-400 font-bold block text-[10px] uppercase">1. Client / Ingestion</span>
+                        <span>REST Payload & Events</span>
+                      </div>
+                      <div className={`p-3 rounded-lg border text-white space-y-1 ${
+                        isBatman ? 'bg-amber-950/60 border-yellow-500/40' : 'bg-purple-950/60 border-purple-500/40'
+                      }`}>
+                        <span className="text-amber-400 font-bold block text-[10px] uppercase">2. Core Processing Engine</span>
+                        <span>Async Worker & Model Infer</span>
+                      </div>
+                      <div className="p-3 rounded-lg bg-slate-900 border border-slate-800 text-slate-200 space-y-1">
+                        <span className="text-emerald-400 font-bold block text-[10px] uppercase">3. Output & Isolation</span>
+                        <span>State DB / Action Dispatch</span>
+                      </div>
+                    </div>
                   </div>
 
                   {/* Key Features */}

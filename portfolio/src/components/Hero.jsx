@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { ArrowRight, Sparkles, Terminal, Code, Activity } from 'lucide-react';
 import { sound } from '../utils/sound';
 import BatLogoSvg from './BatLogoSvg';
@@ -6,9 +6,9 @@ import TechOrbitSphere from './TechOrbitSphere';
 
 const TRANSLATED_TITLES = {
   en: [
-    "AI & Machine Learning Specialist",
-    "Full Stack Software Engineer",
-    "NLP Classification Architect",
+    "3rd Year CSE Student & AI/ML Dev",
+    "Full-Stack & RAG Systems Builder",
+    "Oracle Certified Agentic AI",
     "Open Source Tech Innovator"
   ],
   de: [
@@ -174,6 +174,37 @@ export default function Hero({ onOpenTerminal, onOpenContact }) {
               ? 'Engineered NLP classification platforms, Arkham phishing extensions, and scalable WayneTech backend infrastructure. Bridging high-accuracy Machine Learning with Gotham security architecture.'
               : 'Engineered NLP classification platforms, real-time browser extensions, and scalable full-stack applications. Bridging high-accuracy Machine Learning with robust software architecture.'}
           </p>
+
+          {/* Executive Engineering Dossier Bar */}
+          <div className={`max-w-3xl mx-auto p-4 rounded-2xl border text-left font-mono text-xs space-y-3 shadow-2xl backdrop-blur-xl transition-all ${
+            isBatman
+              ? 'bg-[#0a0d16]/90 border-yellow-500/40 text-yellow-300 shadow-yellow-950/50'
+              : 'bg-slate-950/90 border-purple-500/30 text-purple-200 shadow-purple-950/50'
+          }`}>
+            <div className="flex items-center justify-between text-[11px] pb-2 border-b border-slate-800">
+              <span className="font-bold flex items-center gap-1.5 text-white">
+                <Sparkles size={14} className={isBatman ? 'text-yellow-400' : 'text-emerald-400'} />
+                EXECUTIVE ENGINEERING DOSSIER // PRASANNA BHURKE
+              </span>
+              <span className="text-emerald-400 font-bold px-2 py-0.5 rounded bg-emerald-950/80 border border-emerald-500/30 text-[10px]">
+                STATUS: OPERATIONAL
+              </span>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-slate-300">
+              <div>
+                <span className="text-slate-500 block text-[10px] uppercase font-bold">Role & Domain</span>
+                <span className="font-bold text-white text-xs">3rd Year CSE Student & AI/ML Dev</span>
+              </div>
+              <div>
+                <span className="text-slate-500 block text-[10px] uppercase font-bold">Verified Credentials</span>
+                <span className="font-bold text-amber-400 text-xs">Oracle Agentic AI | JNCIA-Cloud</span>
+              </div>
+              <div>
+                <span className="text-slate-500 block text-[10px] uppercase font-bold">Academic Distinction</span>
+                <span className="font-bold text-purple-300 text-xs">B.Tech CS | Diploma 91.00%</span>
+              </div>
+            </div>
+          </div>
 
           {/* 3D Tech Orbit Sphere */}
           {!isBatman && <TechOrbitSphere />}

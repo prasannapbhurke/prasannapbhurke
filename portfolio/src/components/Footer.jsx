@@ -36,7 +36,7 @@ export default function Footer() {
               </h3>
             </div>
             <p className={`text-xs font-mono ${isBatman ? 'text-amber-400' : 'text-purple-300'}`}>
-              {isBatman ? '🦇 Gotham City Senior Software Engineer & AI Architect' : 'Senior Software Engineer & AI/ML Specialist'}
+              {isBatman ? '🦇 Gotham City CSE Student & Batcave AI Builder' : '3rd Year CSE Student | AI/ML & Full-Stack Developer'}
             </p>
           </div>
 

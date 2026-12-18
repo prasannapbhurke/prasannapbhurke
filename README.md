@@ -1,12 +1,12 @@
 <div align="center">
 
 <!-- 1. ANIMATED HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7000ff&height=240&section=header&text=PRASANNA%20BHURKE&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Senior%20Software%20Engineer%20%7C%20AI/ML%20Specialist&descSize=18&descAlignY=62&descAlign=50" width="100%" alt="Header Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7000ff&height=240&section=header&text=PRASANNA%20BHURKE&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=3rd%20Year%20CSE%20Student%20%7C%20AI%2FML%20%26%20Full-Stack%20Developer&descSize=18&descAlignY=62&descAlign=50" width="100%" alt="Header Banner"/>
 
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=9D4EDD&center=true&vCenter=true&width=750&lines=Senior+Software+Engineer+%7C+AI%2FML+Specialist;Oracle+Certified+Agentic+AI+%26+Systems+Architect;Python%2C+C%2B%2B%2C+Java+%26+Quantum+Computing;Android+Developer+%7C+Full+Stack+%26+Automation+Bots" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=9D4EDD&center=true&vCenter=true&width=750&lines=3rd+Year+B.Tech+CSE+Student+%7C+AI%2FML+%26+Full-Stack+Dev;Oracle+Certified+Agentic+AI+%7C+Juniper+JNCIA-Cloud;Python%2C+C%2B%2B%2C+Java+%26+Quantum+Computing;Android+Developer+%7C+DevOps+%26+RAG+Systems" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -70,9 +70,9 @@
 ```text
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
 │                                                                                        │
-│   🚀 PRASANNA BHURKE — EXECUTIVE ENGINEERING DOSSIER                                   │
-│   STATUS: OPERATIONAL  |  ROLE: SENIOR SOFTWARE ENGINEER & AI ARCHITECT                │
-│   CERTIFIED: ORACLE AGENTIC AI | AWS CLOUD | ANDROID DEVELOPER VIRTUAL INTERN          │
+│   🚀 PRASANNA BHURKE — ENGINEERING PORTFOLIO & DOSSIER                                  │
+│   STATUS: OPERATIONAL  |  ROLE: 3RD YEAR CSE STUDENT | AI/ML & FULL-STACK DEVELOPER    │
+│   CERTIFIED: ORACLE AGENTIC AI | JNCIA-CLOUD | DEVOPS & GENAI VIRTUAL INTERN           │
 │                                                                                        │
 │   "Security, Scalability & Simplicity by Design"                                       │
 │                                                                                        │
@@ -88,15 +88,15 @@
 
 | Attribute | Details & Specifications |
 | :--- | :--- |
-| **Current Role** | **Senior Software Engineer & AI Architect** |
-| **Education** | **B.Tech in Computer Science & Engineering (CGPA: 8.0)** |
+| **Current Role** | **3rd Year B.Tech CSE Student & AI/ML Developer** |
+| **Education** | **B.Tech in Computer Science & Engineering (3rd Year, CGPA: 8.0)** |
 | **Diploma** | **Electronics & Computer Engineering (91.00%)** |
-| **Key Credentials** | **Oracle Certified Agentic AI** \| **AWS Cloud** \| **EduSkills Android Developer Intern** |
-| **Primary Domains** | Agentic AI Systems, Machine Learning NLP, Systems C++, Android & Full Stack Web |
+| **Key Credentials** | **Oracle Certified Agentic AI** \| **AICTE-EduSkills GenAI & DevOps** \| **Juniper JNCIA-Cloud** \| **AWS Cloud** |
+| **Primary Domains** | Agentic AI & RAG Systems, Machine Learning NLP, DevOps & Cloud, Android & Full-Stack Web |
 | **Core Stack** | `Python` `C++` `Java` `React` `FastAPI` `Android Studio` `MySQL` `Docker` |
 | **Specialized Skills** | Quantum Computing, Mistral AI, AI Automation Bots, Data Analytics & Blender 3D |
 | **Official Resume** | [📄 Download Resume PDF](https://prasannapbhurke.github.io/prasannapbhurke/resume.pdf) \| [📄 View LaTeX Source](https://github.com/prasannapbhurke/prasannapbhurke/blob/main/resume.tex) |
-| **Open To** | Full-Time Senior Software / AI Engineer Roles & Technical Consulting |
+| **Open To** | Software Engineering / AI-ML Internships, Research & Full-Stack Roles |
 | **Time Zone** | IST (UTC +5:30) — *Flexible for Global Distributed Teams* |
 | **Availability** | **Immediate / 30 Days Notice** |
 | **Direct Contact** | [Email Prasanna](mailto:prasannapbhurke@gmail.com) \| [LinkedIn Profile](https://www.linkedin.com/in/prasanna-bhurke-25a10931a) \| [Live Portfolio](https://prasannapbhurke.github.io/prasannapbhurke/) |
@@ -108,13 +108,13 @@
 <!-- 2. ABOUT SECTION -->
 ## 👨‍💻 About Me
 
-Experienced **Senior Software Engineer & AI/ML Specialist** with a proven track record of engineering scalable backend microservices, high-precision NLP threat classification pipelines, interactive 3D WebGL interfaces, and autonomous Agentic AI workflows. Certified in **Oracle Agentic AI**, **AWS Cloud**, and **Android Development**, I bridge computer science fundamentals with cutting-edge AI and mobile architecture.
+3rd Year **Computer Science & Engineering (B.Tech)** student and **AI/ML & Full-Stack Developer** passionate about building scalable backend services, hybrid RAG pipelines, cybersecurity tooling, interactive 3D WebGL interfaces, and autonomous Agentic AI workflows. Certified in **Oracle Agentic AI**, **AICTE–EduSkills GenAI & DevOps**, **Juniper JNCIA-Cloud**, and **AWS Cloud**, I bridge computer science fundamentals with practical AI, cloud, and mobile engineering.
 
 - ⚙️ **Software Engineering Discipline**: Designing modular microservices, RESTful APIs, multi-threaded C++ engines, and Java OOP systems.
-- 🧠 **Agentic AI & ML Engineering**: Building autonomous AI agents, LLM tool pipelines (Mistral AI, Cursor, Ollama), text classification models, and TF-IDF feature pipelines.
+- 🧠 **Agentic AI & ML Engineering**: Building autonomous AI agents, hybrid RAG pipelines (ChromaDB + BM25), LLM tool workflows, and TF-IDF text classifiers.
 - 📱 **Mobile & Web Architecture**: Developing native Android applications with Android Studio, full-stack React single-page apps, and Chrome Extensions.
-- ⚛️ **Quantum & Advanced Systems**: Exploring Quantum Computing algorithms, Qiskit simulations, and low-latency systems optimization.
-- 🤝 **Open To**: Senior Software Engineering, Machine Learning Engineering, Full Stack Architecture roles, and enterprise open-source collaborations.
+- ⚛️ **Quantum & Cloud Systems**: Exploring Quantum Computing algorithms, Docker/Kubernetes isolation, and cloud infrastructure.
+- 🤝 **Open To**: Software Engineering & AI/ML Internships, Research Collaborations, and Entry-Level / Graduate Engineering roles.
 
 ---
 
@@ -200,18 +200,21 @@ Experienced **Senior Software Engineer & AI/ML Specialist** with a proven track 
 <!-- 5. VERIFIED CERTIFICATIONS SECTION -->
 ## [📜 Verified Certifications & Credentials](./cert)
 
-> [Open the complete certificate vault (43 original files)](./cert)
+> [Open the complete certificate vault (46 original files)](./cert)
 
 <div align="center">
 
 ### 🧠 Agentic AI & Artificial Intelligence
 <img src="https://img.shields.io/badge/Oracle-Certified%20Agentic%20AI%20Specialist-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle Agentic AI"/>
+<img src="https://img.shields.io/badge/AICTE%20%2F%20EduSkills-GenAI%2C%20Deep%20Learning%20%26%20LLMs%20(Grade%20O)-0052CC?style=for-the-badge&logo=openai&logoColor=white" alt="GenAI Deep Learning LLM Virtual Internship"/>
 <img src="https://img.shields.io/badge/AI-Agents%20%26%20Automation%20Bots-7000FF?style=for-the-badge&logo=probot&logoColor=white" alt="AI Agents & Bots"/>
 <img src="https://img.shields.io/badge/Mistral%20AI-LLM%20Masterclass-FF6B6B?style=for-the-badge&logo=openai&logoColor=white" alt="Mistral AI Masterclass"/>
 
 <br/><br/>
 
-### ☁️ Cloud & Mobile Development
+### ☁️ Cloud, DevOps & Mobile Development
+<img src="https://img.shields.io/badge/EduSkills-DevOps%20%26%20Cloud%20Automation%20Intern-10B981?style=for-the-badge&logo=docker&logoColor=white" alt="DevOps & Cloud Automation"/>
+<img src="https://img.shields.io/badge/Juniper%20%2F%20HPE-JNCIA--Cloud%20Associate-84B135?style=for-the-badge&logo=junipernetworks&logoColor=white" alt="Juniper JNCIA-Cloud Associate"/>
 <img src="https://img.shields.io/badge/AWS-Cloud%20Certified-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Cloud"/>
 <img src="https://img.shields.io/badge/AICTE%20%2F%20EduSkills-Android%20Developer%20Virtual%20Internship-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android Virtual Internship"/>
 <img src="https://img.shields.io/badge/Android%20Studio-Java%20App%20Development-34A853?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio Java"/>
@@ -251,6 +254,96 @@ Experienced **Senior Software Engineer & AI/ML Specialist** with a proven track 
 
 <!-- 7. FEATURED PROJECTS SECTION -->
 ## 🚀 Featured Engineering Projects
+
+<details>
+<summary><b>00a. ResearchPilot (AI Research Discovery, Hybrid RAG & Knowledge Graph)</b></summary>
+
+<br/>
+
+AI-powered research paper discovery, hybrid RAG, literature synthesis, integrity audit, and knowledge graph platform.
+
+| Stack | Architecture | Retrieval | Deployment | Impact | Repository |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Python, Hybrid RAG, Knowledge Graphs, Docker | Modular AI Pipeline | Semantic + Lexical Retrieval | Containerized Docker | Automated Literature Synthesis | [View Codebase](https://github.com/prasannapbhurke/researchpilot) |
+
+</details>
+
+<br/>
+
+<details>
+<summary><b>00b. AetherCode Cloud Sandbox (Pyodide WebAssembly & Docker Web IDE)</b></summary>
+
+<br/>
+
+Cloud-based sandboxed Python code execution platform and web IDE powered by Pyodide WebAssembly and Docker isolation.
+
+| Stack | Runtime | Isolation | Interface | Impact | Repository |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| JavaScript, Pyodide WebAssembly, Docker, CSS | Browser WASM + Containers | Sandboxed Execution | Interactive Web IDE | Safe Cloud Code Execution | [View Codebase](https://github.com/prasannapbhurke/aethercode-cloud-sandbox) |
+
+</details>
+
+<br/>
+
+<details>
+<summary><b>00c. AegisCloud SOC (Cybersecurity SIEM + SOAR Threat Detection)</b></summary>
+
+<br/>
+
+Cloud-based cybersecurity log monitoring and threat detection system combining SIEM telemetry ingestion with SOAR response workflows.
+
+| Stack | Focus | Detection | Automation | Impact | Repository |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Python, SIEM, SOAR, Log Analytics | Cloud Security Operations | Real-Time Log Anomaly Detection | Automated Response Playbooks | Proactive SOC Monitoring | [View Codebase](https://github.com/prasannapbhurke/aegiscloud-soc) |
+
+</details>
+
+<br/>
+
+<details>
+<summary><b>00d. Cybersecurity RAG Assistant (Hybrid Vector/BM25 + Kubernetes)</b></summary>
+
+<br/>
+
+Cloud-based Cybersecurity RAG Assistant built with FastAPI, React, hybrid Vector/BM25 retrieval, Docker, and Kubernetes.
+
+| Stack | Retrieval | Orchestration | Frontend | Impact | Repository |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Python, FastAPI, React, Docker, Kubernetes | Hybrid Vector + BM25 | Kubernetes & Containers | React Security Console | Grounded Security Q&A | [View Codebase](https://github.com/prasannapbhurke/Cybersecurity_RAG_Assistant) |
+
+</details>
+
+<br/>
+
+<details>
+<summary><b>00e. SmartRAG (Offline-First Multimodal Document Q&A)</b></summary>
+
+<br/>
+
+100% offline-first multimodal Document Q&A system with hybrid search (ChromaDB + BM25 + RRF) and RapidOCR diagram parsing.
+
+| Stack | Search | OCR | Privacy | Impact | Repository |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Python, ChromaDB, BM25, RRF, RapidOCR | Hybrid Vector + RRF Fusion | Diagram & Image OCR | 100% Offline-First | Private Multimodal RAG | [View Codebase](https://github.com/prasannapbhurke/SmartRAG) |
+
+</details>
+
+<br/>
+
+<details>
+<summary><b>00f. CloudDedup (Cloud File Deduplication & Storage Optimizer)</b></summary>
+
+<br/>
+
+Full-stack cloud file deduplication and storage optimization platform for identifying duplicate file groups and reclaiming storage.
+
+| Stack | Focus | Backend | Frontend | Impact | Repository |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Python, JavaScript, HTML5, CSS3 | Storage Optimization | Hash-Based Deduplication | Interactive Web Dashboard | Reduced Storage Footprint | [View Codebase](https://github.com/prasannapbhurke/CloudDedup) |
+
+</details>
+
+<br/>
 
 <details>
 <summary><b>01. Sentinel-AI-X (AI Security & Threat Intelligence)</b></summary>
@@ -511,12 +604,30 @@ flowchart TD
 <!-- 9. EXPERIENCE & MISSION LOGS -->
 ## 💼 Engineering & Virtual Internship Logs
 
-### **Senior Software Engineer & AI Architect**
-*Enterprise AI & Web Innovations* | **2023 – Present**
+### **DevOps & Cloud Automation Virtual Intern**
+*AICTE / EduSkills Academy (8-Week Virtual Internship)* | **Oct 2026 – Dec 2026**
 
-- Architected high-accuracy NLP threat classification models, autonomous Agentic AI loops, and browser extension backends.
-- Developed full-stack microservice applications integrating FastAPI/Node.js backends with responsive React frontends.
-- Certified in Oracle Agentic AI Specialist tools and AWS Cloud infrastructure.
+- Completed hands-on training in Git advanced workflows, Linux shell scripting, Docker & Docker Compose, GitHub Actions CI/CD, Terraform IaC, Ansible, and Kubernetes orchestration.
+- Built a scalable microservice capstone integrating CI/CD pipelines and Infrastructure as Code.
+- **Skills:** `Docker` `Kubernetes` `Terraform` `GitHub Actions` `Linux` `CI/CD`
+
+<br/>
+
+### **Generative AI, Deep Learning & Language Models Virtual Intern**
+*AICTE / EduSkills Virtual Internship (Grade: O — Outstanding)* | **Jun 2026 – Aug 2026**
+
+- Completed an 8-week virtual internship focused on Generative AI, deep learning architectures, and large language model workflows.
+- Applied RAG, OCR, and agentic AI concepts across independent Sem 5 engineering projects (`ResearchPilot`, `SmartRAG`, `Cybersecurity RAG Assistant`).
+- **Skills:** `Generative AI` `Deep Learning` `LLMs` `Python` `RAG`
+
+<br/>
+
+### **B.Tech CSE Student — AI/ML & Full-Stack Builder**
+*Independent & Open-Source Projects* | **2024 – Present**
+
+- Built NLP threat classification models, hybrid RAG assistants, sandboxed code execution platforms, and browser extension backends.
+- Developed full-stack microservice applications integrating FastAPI/Node.js backends with React frontends.
+- Certified in Oracle Agentic AI, Juniper JNCIA-Cloud Associate, and AWS Cloud fundamentals.
 - **Skills:** `Python` `Oracle Agentic AI` `FastAPI` `Java` `C++` `React` `MySQL` `Docker`
 
 <br/>

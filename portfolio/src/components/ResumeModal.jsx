@@ -102,7 +102,7 @@ export default function ResumeModal({ isOpen, onClose }) {
 
         {/* Modal Navigation Tabs */}
         <div className="flex border-b border-slate-800 bg-slate-950/60 px-6 gap-4 text-xs font-mono overflow-x-auto">
-          {['education', 'skills', 'projects', 'achievements', 'leadership', 'interests'].map((tab) => (
+          {['pdf_preview', 'education', 'skills', 'projects', 'achievements', 'leadership'].map((tab) => (
             <button
               key={tab}
               onClick={() => { sound.playClick(); setActiveTab(tab); }}
@@ -114,7 +114,7 @@ export default function ResumeModal({ isOpen, onClose }) {
                   : 'border-transparent text-slate-400 hover:text-slate-200'
               }`}
             >
-              // {tab}
+              // {tab === 'pdf_preview' ? 'Executive PDF View' : tab}
             </button>
           ))}
         </div>
@@ -122,6 +122,30 @@ export default function ResumeModal({ isOpen, onClose }) {
         {/* Modal Body Content */}
         <div className="p-6 sm:p-8 overflow-y-auto space-y-6 flex-1 text-slate-200 text-sm leading-relaxed">
           
+          {activeTab === 'pdf_preview' && (
+            <div className="space-y-4 animate-fadeIn">
+              <div className="flex items-center justify-between p-4 rounded-xl bg-slate-950/80 border border-purple-500/30 text-xs font-mono">
+                <span className="text-purple-300 font-bold flex items-center gap-2">
+                  <Briefcase size={15} /> Official Executive Curriculum Vitae (PDF)
+                </span>
+                <button
+                  onClick={handleDownloadPdf}
+                  className="px-3 py-1.5 rounded-lg bg-purple-600 hover:bg-purple-500 text-white font-bold flex items-center gap-1.5 transition-all"
+                >
+                  <Download size={13} />
+                  <span>Download PDF</span>
+                </button>
+              </div>
+
+              <div className="w-full h-[55vh] rounded-xl border border-slate-800 bg-slate-950 overflow-hidden">
+                <iframe
+                  src="resume.pdf"
+                  title="Prasanna Bhurke Resume PDF"
+                  className="w-full h-full border-none"
+                />
+              </div>
+            </div>
+          )}
           {activeTab === 'education' && (
             <div className="space-y-6 animate-fadeIn">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

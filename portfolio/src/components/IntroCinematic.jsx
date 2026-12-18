@@ -64,7 +64,7 @@ export default function IntroCinematic({ onComplete }) {
             Prasanna Bhurke
           </h1>
           <p className="text-yellow-400/70 font-mono text-[11px] tracking-widest uppercase">
-            Senior Software Engineer
+            3rd Year CSE Student & AI/ML Developer
           </p>
         </div>
       </div>

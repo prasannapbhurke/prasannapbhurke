@@ -95,7 +95,7 @@ export default function Contact({ onClose }) {
               </h3>
               
               <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
-                I am actively seeking Senior Software Engineering, AI Platform Architecture, and Full Stack Development opportunities.
+                I am actively seeking Software Engineering & AI/ML Internships, Research Collaborations, and Full-Stack Development opportunities.
               </p>
 
               {/* Email Copier */}
