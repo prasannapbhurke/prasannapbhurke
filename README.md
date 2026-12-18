@@ -200,7 +200,7 @@
 <!-- 5. VERIFIED CERTIFICATIONS SECTION -->
 ## [📜 Verified Certifications & Credentials](./cert)
 
-> [Open the complete certificate vault (46 original files)](./cert)
+> [Open the complete certificate vault (49 original files)](./cert)
 
 <div align="center">
 
@@ -213,8 +213,10 @@
 <br/><br/>
 
 ### ☁️ Cloud, DevOps & Mobile Development
-<img src="https://img.shields.io/badge/EduSkills-DevOps%20%26%20Cloud%20Automation%20Intern-10B981?style=for-the-badge&logo=docker&logoColor=white" alt="DevOps & Cloud Automation"/>
+<img src="https://img.shields.io/badge/EduSkills-DevOps%20%26%20Cloud%20Automation%20(Grade%20O)-10B981?style=for-the-badge&logo=docker&logoColor=white" alt="DevOps & Cloud Automation"/>
+<img src="https://img.shields.io/badge/AICTE%20%2F%20HPE%20Juniper-Networking%20Cloud%20Intern%20(Grade%20O)-0EA5E9?style=for-the-badge&logo=junipernetworks&logoColor=white" alt="Networking Cloud Virtual Internship"/>
 <img src="https://img.shields.io/badge/Juniper%20%2F%20HPE-JNCIA--Cloud%20Associate-84B135?style=for-the-badge&logo=junipernetworks&logoColor=white" alt="Juniper JNCIA-Cloud Associate"/>
+<img src="https://img.shields.io/badge/Cursa-Cloud%20Computing%20(51h%2010m)-059669?style=for-the-badge&logo=icloud&logoColor=white" alt="Cloud Computing 51h"/>
 <img src="https://img.shields.io/badge/AWS-Cloud%20Certified-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Cloud"/>
 <img src="https://img.shields.io/badge/AICTE%20%2F%20EduSkills-Android%20Developer%20Virtual%20Internship-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android Virtual Internship"/>
 <img src="https://img.shields.io/badge/Android%20Studio-Java%20App%20Development-34A853?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio Java"/>
@@ -224,6 +226,7 @@
 ### ⚡ Systems Engineering & Data Structures
 <img src="https://img.shields.io/badge/C++-48--Hour%20Mastery%20%26%20Systems-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++ 48hr Mastery"/>
 <img src="https://img.shields.io/badge/C++-Data%20Structures%20%26%20OOP-004482?style=for-the-badge&logo=cplusplus&logoColor=white" alt="DS & OOP C++"/>
+<img src="https://img.shields.io/badge/Cisco%20%2F%20Python%20Institute-Python%20Essentials%202-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Python Essentials 2"/>
 <img src="https://img.shields.io/badge/Python-Data%20Structures%20%26%20Algorithms-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python DS & Algo"/>
 <img src="https://img.shields.io/badge/Java-25--Hour%20Object--Oriented%20Programming-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java OOP"/>
 
