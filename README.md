@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- 1. ANIMATED HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7000ff&height=240&section=header&text=PRASANNA%20BHURKE&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=3rd%20Year%20CSE%20Student%20%7C%20AI%2FML%20%26%20Full-Stack%20Developer&descSize=18&descAlignY=62&descAlign=50" width="100%" alt="Header Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7000ff&height=240&section=header&text=PRASANNA%20BHURKE&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=3rd%20Year%20CSE%20Student%20%7C%20AI/ML%20and%20Full-Stack%20Developer&descSize=18&descAlignY=62&descAlign=50" width="100%" alt="Header Banner"/>
 
 <br/>
 
