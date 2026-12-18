@@ -65,10 +65,10 @@ const agentLoop = new AgenticAIWorkflow({
   tools: [threatInspectionTool, codeAnalysisTool],
   verificationMode: "strict-zero-trust"
 });`}:t.includes(`project`)||t.includes(`sentinel`)||t.includes(`threat`)||t.includes(`dsa`)||t.includes(`logiclens`)?{text:`Prasanna's key engineered projects include:
-• **Sentinel-AI-X**: Autonomous AI threat intelligence agent delivering sub-30ms vulnerability payload detection.
-• **DSA Visualizer Pro**: Interactive algorithm execution tracing engine & native Android APK (Java).
-• **LogicLens**: Cross-platform Electron desktop visualizer for memory stack frames and AST transitions.
-• **BeatMatch-Reel**: AI audio-video synchronization tool.`,snippet:`// Sentinel-AI-X Sub-30ms Payload Inspection Engine
+• **ResearchPilot**: AI-powered research paper discovery, hybrid RAG, integrity audit, and knowledge graph platform.
+• **AetherCode Cloud Sandbox**: Sandboxed Python web IDE with Pyodide WebAssembly & Docker isolation.
+• **Cybersecurity RAG Assistant**: FastAPI + React hybrid Vector/BM25 RAG with Docker & Kubernetes.
+• **DSA Visualizer Pro**: Interactive algorithm execution tracing engine & native Android APK (Java).`,snippet:`// Sentinel-AI-X Sub-30ms Payload Inspection Engine
 async function inspectPayload(payload) {
   const threatScore = await zeroTrustModel.evaluate(payload);
   if (threatScore > 0.85) return quarantinePayload(payload);
@@ -187,16 +187,7 @@ class SentinelAgent:
 }`,expectedOutput:`[ALGORITHM] Executing QuickSort on Array[16]...
 [PIVOT] Selected Element 45 as Pivot @ Index 8
 [SWAP] Swapping Index 3 (78) with Index 6 (12)
-[VISUALIZER] Rendered step-by-step memory stack & complexity graph`,details:{architecture:`Developed in Java and Android Studio featuring interactive step-by-step animation callbacks for Sorting, Trees, Graphs, and Dynamic Programming algorithms.`,features:[`30+ interactive algorithm animations (Sorting, Graph, Trees, DP)`,`Native Android APK build + Desktop AWT/Swing control center`,`Real-time Big-O time & space complexity grapher`,`Step-by-step execution playback controls (Play, Pause, Step Next)`]}},{id:`beatmatch-reel`,title:`BeatMatch-Reel`,category:`AI Audio & Video Processing`,description:`Automated AI audio-video synchronization tool that aligns music beats with video cutpoints for seamless social media reel generation.`,image:`https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80`,tags:[`Python`,`Audio Processing`,`Beat Detection`,`Video Sync`,`FFmpeg`],metrics:{tempo:`Real-time BPM Tracking`,sync:`Sub-frame Precision`,export:`Automated MP4 Reel`},githubUrl:`https://github.com/prasannapbhurke/BeatMatch-Reel`,sampleCode:`import librosa
-
-def extract_beats(audio_path):
-    y, sr = librosa.load(audio_path)
-    tempo, beat_frames = librosa.beat.beat_track(y=y, sr=sr)
-    beat_times = librosa.frames_to_time(beat_frames, sr=sr)
-    return tempo, beat_times`,expectedOutput:`[AUDIO ENGINE] Analyzing track tempo...
-[BPM DETECTED] 128.0 BPM (Transients identified: 42 beat markers)
-[VIDEO SYNC] Aligning 6 clip transitions to peak beat frames
-[RENDER] Successfully exported BeatMatched Reel (reel_output.mp4)`,details:{architecture:`Uses Librosa spectral audio processing in Python to detect audio onset transients and BPM tempo, pairing peak beat timestamps with FFmpeg video editing cuts.`,features:[`Librosa audio spectral analysis & transient peak detection`,`Automated frame-accurate video cut alignment to music beats`,`FFmpeg video rendering pipeline for high-quality MP4 output`,`Configurable BPM thresholds and transition effects`]}},{id:`logiclens`,title:`LogicLens`,category:`Desktop App & Programming Logic`,description:`Interactive desktop application for Java & C programming logic visualization, step-by-step memory inspection, and AST execution tracing.`,image:`https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80`,tags:[`JavaScript`,`Electron`,`React`,`Java`,`C`,`Vite`],metrics:{execution:`AST Inspection`,platform:`Electron Cross-Platform`,memory:`Stack & Heap Visualizer`},githubUrl:`https://github.com/prasannapbhurke/LogicLens`,sampleCode:`// LogicLens Execution Tracer
+[VISUALIZER] Rendered step-by-step memory stack & complexity graph`,details:{architecture:`Developed in Java and Android Studio featuring interactive step-by-step animation callbacks for Sorting, Trees, Graphs, and Dynamic Programming algorithms.`,features:[`30+ interactive algorithm animations (Sorting, Graph, Trees, DP)`,`Native Android APK build + Desktop AWT/Swing control center`,`Real-time Big-O time & space complexity grapher`,`Step-by-step execution playback controls (Play, Pause, Step Next)`]}},{id:`logiclens`,title:`LogicLens`,category:`Desktop App & Programming Logic`,description:`Interactive desktop application for Java & C programming logic visualization, step-by-step memory inspection, and AST execution tracing.`,image:`https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80`,tags:[`JavaScript`,`Electron`,`React`,`Java`,`C`,`Vite`],metrics:{execution:`AST Inspection`,platform:`Electron Cross-Platform`,memory:`Stack & Heap Visualizer`},githubUrl:`https://github.com/prasannapbhurke/LogicLens`,sampleCode:`// LogicLens Execution Tracer
 const { spawn } = require('child_process');
 
 function traceExecution(sourceFile) {
